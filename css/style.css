@@ -1,0 +1,908 @@
+/* start of grouping */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    font-family: "Chakra Petch", sans-serif;
+    -webkit-tap-highlight-color: transparent;
+}
+
+::selection {
+    background-color: var(--color-primary);
+    color: var(--color-dark);
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+li {
+    list-style: none;
+}
+
+select {
+    appearance: auto !important;
+    -webkit-appearance: auto !important;
+}
+
+a {
+    text-decoration: none;
+    cursor: pointer;
+}
+
+:root {
+    --color-dark: #0b0e13;
+    --color-light: #f1f1f1;
+    --color-primary: #cbfe1c;
+    --color-green-400: #05df72;
+    --color-gray-400: #99a1af;
+    --color-gray-300: #d1d5dc;
+    --color-gray-600: #4a5565;
+    --color-gray-700: #364153;
+    --color-gray-800: #1e2939;
+    --color-gray-900: #101828;
+    --fast-transition: .15s;
+    --normal-transition: .3s;
+    --space-4: 16px;
+    --space-8: 32px;
+}
+
+.flex-center {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.text-size-2xl {
+    font-size: 1.5rem;
+    line-height: 1.33333;
+}
+
+.text-size-xl {
+    font-size: 1.25rem;
+    line-height: 1.4;
+}
+
+.text-size-lg {
+    font-size: 1.125rem;
+    line-height: 1.55556;
+}
+
+.text-size-sm {
+    font-size: .75rem;
+    line-height: 1.33333;
+}
+
+.text-size-md {
+    font-size: .875rem;
+    line-height: 1.42857;
+}
+
+.main-color {
+    color: var(--color-primary);
+}
+
+.bg-main {
+    background-color: var(--color-primary);
+}
+
+.color-dark {
+    color: var(--color-dark);
+}
+
+.color-light {
+    color: var(--color-light);
+}
+
+.bg-dark {
+    background-color: var(--color-dark) !important;
+}
+
+.main-border {
+    border-color: var(--color-primary);
+}
+
+.border-gray-700 {
+    border-color: var(--color-gray-700) !important;
+}
+
+.border-gray-800 {
+    border-color: var(--color-gray-800) !important;
+}
+
+.color-gray-400 {
+    color: var(--color-gray-400);
+}
+
+.heading-font {
+    font-family: "Days one", sans-serif;
+}
+
+footer .container,
+nav .container,
+.contact-us-section .container,
+.our-team-section .container,
+.what-we-do-section .container,
+.our-games-section .container {
+    max-width: 80rem !important;
+}
+
+.contact-us-section,
+.our-team-section,
+.what-we-do-section,
+.our-games-section {
+    padding-block: 6rem;
+}
+
+.what-we-do-section .card .icon,
+.contact-us-section .card .icon {
+    width: 4rem;
+    height: 4rem;
+}
+
+
+.contact-us-section button,
+.home-section button,
+.navbar .right-header button {
+    transition: background-color var(--fast-transition);
+}
+
+.contact-us-section button:hover,
+.navbar .right-header button:hover,
+.home-section button:hover {
+    background: #c9fe1cb5 !important;
+    color: var(--color-dark) !important;
+}
+
+.contact-us-section button::before,
+.home-section button::before,
+.navbar .right-header button::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 100%;
+    height: 100%;
+    left: -100%;
+    background: linear-gradient(90deg, #0000, #fff6, #0000);
+    transition: left .6s;
+}
+
+.navbar .right-header button:hover::before,
+.home-section button:hover::before,
+.contact-us-section button:hover::before {
+    left: 100%;
+}
+
+/* end of grouping */
+
+/* start of header component */
+
+.container .title .top-title {
+    letter-spacing: .2rem;
+}
+
+.container .title .top-title::before,
+.container .title .top-title::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    width: 64px;
+    height: 2px;
+    transform: translateY(-50%);
+}
+
+.container .title .top-title::after {
+    right: -80px;
+    background: linear-gradient(to right, var(--color-primary), transparent);
+}
+
+.container .title .top-title::before {
+    left: -80px;
+    background: linear-gradient(to left, var(--color-primary), transparent);
+}
+
+.container .title h2 {
+    font-size: 3rem;
+    line-height: 1;
+}
+
+/* end of header component */
+
+/* start of navbar */
+
+.navbar-toggler:focus {
+    box-shadow: none !important;
+}
+
+.navbar-toggler-icon {
+    filter: brightness(0) invert(1);
+}
+
+.navbar .navbar-brand {
+    margin-right: var(--space-8);
+}
+
+nav .nav-item .nav-link {
+    transition: color var(--fast-transition) cubic-bezier(.4, 0, .2, 1);
+}
+
+.navbar-brand:hover,
+.navbar-brand:focus {
+    color: var(--color-primary);
+}
+
+nav .nav-item .nav-link:hover {
+    color: var(--color-primary);
+}
+
+nav .nav-item .nav-link.active {
+    color: var(--color-primary);
+}
+
+.navbar .right-header span {
+    transition: color var(--fast-transition) cubic-bezier(.4, 0, .2, 1);
+    cursor: pointer;
+}
+
+.navbar .right-header span:hover {
+    color: var(--color-primary);
+}
+
+/* end of navbar */
+
+/* start of home section */
+
+.home-section .container-xl {
+    padding-block: 2.8125rem;
+}
+
+.home-section {
+    padding: 7.5rem 0 4rem;
+    background-image: linear-gradient(#000000e0, #000000e0), url(../images/hero-bg.jpg);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+.home-section .hero-section-text h1,
+.home-section .hero-section-text h1 span {
+    font-size: 2.5rem;
+    line-height: 1.25;
+}
+
+.home-section .buttons button {
+    width: 100%;
+}
+
+.home-section .buttons button:last-child:hover {
+    background: var(--color-primary) !important;
+}
+
+.home-section .hero-section-text p {
+    line-height: 1.625;
+    color: var(--color-gray-300);
+    padding-bottom: var(--space-8);
+}
+
+.home-section .buttons button {
+    padding: 0 var(--space-8);
+}
+
+.home-section .hero-image {
+    background: linear-gradient(to right, var(--color-primary), var(--color-green-400));
+    height: 224px;
+}
+
+.home-section .col-6 {
+    width: 49% !important;
+}
+
+.home-section .badge-hero-section {
+    bottom: -24px;
+    padding: 14px;
+    left: -14px;
+}
+
+/* end of home section */
+
+/* start of our games section */
+.our-games-section .carousel-item .layer-top span {
+    background-color: #00000080;
+    padding: 0 .75rem;
+}
+
+.our-games-section .carousel-buttons button {
+    width: 56px !important;
+    height: 56px !important;
+    transition: border-color var(--normal-transition), color var(--normal-transition);
+}
+
+.our-games-section .carousel-buttons button:hover {
+    color: var(--color-primary);
+    border-color: var(--color-primary) !important;
+}
+
+.our-games-section .carousel .view-all {
+    padding: 0 var(--space-8);
+    transition: background-color var(--fast-transition), color var(--fast-transition)
+}
+
+.our-games-section .carousel .view-all:hover {
+    color: var(--color-dark);
+    background-color: var(--color-primary);
+}
+
+.our-games-section .carousel-item .images .item-container {
+    height: 292px;
+    transition: border var(--normal-transition);
+    border-color: transparent !important;
+    cursor: pointer;
+}
+
+.our-games-section .carousel-item .item-container .image-layer {
+    transition: transform var(--normal-transition);
+    background: linear-gradient(to top, #c9fe1cab 10%, transparent, transparent);
+    transform: translateY(100%);
+}
+
+.our-games-section .carousel-item .item-container .layer-top {
+    top: -32px;
+    left: 16px;
+    transition: top var(--normal-transition);
+}
+
+.our-games-section .carousel-item .item-container:hover .layer-top {
+    top: 16px;
+}
+
+.our-games-section .carousel-item .item-container .layer-bottom {
+    bottom: -7rem;
+    transition: bottom var(--normal-transition);
+}
+
+.our-games-section .carousel-item .item-container:hover .layer-bottom {
+    bottom: 0;
+}
+
+.our-games-section .carousel-item .images .item-container:hover .image-layer {
+    transform: translateY(0);
+}
+
+.our-games-section .carousel-item .item-container img {
+    transition: transform .5s;
+
+}
+
+.our-games-section .carousel-item .item-container:hover img {
+    transform: scale(1.08);
+}
+
+.our-games-section .carousel-item .images .item-container:hover {
+    border-color: var(--color-primary) !important;
+}
+
+/* end of our games section */
+
+/* start of what we do section */
+
+.what-we-do-section .container .title p {
+    font-size: 3rem;
+    line-height: 1;
+}
+
+.what-we-do-section .card .icon {
+    background-color: var(--color-gray-800);
+    transition: color var(--normal-transition), background-color var(--normal-transition);
+}
+
+.what-we-do-section .card:hover .icon {
+    color: var(--color-dark) !important;
+    background-color: var(--color-primary);
+}
+
+.what-we-do-section .card {
+    background-color: #1a1a1a;
+    border-color: var(--color-gray-800) !important;
+    transition: border-color var(--normal-transition);
+    cursor: pointer;
+}
+
+.what-we-do-section .card:hover {
+    border-color: var(--color-primary) !important;
+}
+
+.what-we-do-section .card .arrow {
+    content: "";
+    width: 0;
+    height: 0;
+}
+
+.what-we-do-section .card .arrow-top {
+    top: -24px;
+    left: -24px;
+    border-top: 1.5rem solid var(--color-primary);
+    border-right: 1.5rem solid transparent;
+    transition: top var(--normal-transition), left var(--normal-transition);
+}
+
+.what-we-do-section .card .arrow-bottom {
+    bottom: -24px;
+    right: -24px;
+    border-bottom: 1.5rem solid var(--color-primary);
+    border-left: 1.5rem solid transparent;
+    transition: bottom var(--normal-transition), right var(--normal-transition);
+}
+
+.what-we-do-section .card:hover .arrow-top {
+    top: 16px;
+    left: 16px;
+}
+
+.what-we-do-section .card:hover .arrow-bottom {
+    bottom: 16px;
+    right: 16px;
+}
+
+.what-we-do-section::after {
+    content: "";
+    position: absolute;
+    background: linear-gradient(90deg, transparent, var(--color-primary) 20%, var(--color-primary) 80%, transparent);
+    width: 80%;
+    max-width: 600px;
+    height: 2px;
+    box-shadow: 0 0 10px var(--color-primary), 0 0 20px #cbfe1c4d;
+    bottom: 0;
+    left: 50%;
+    transform: translate(-50%);
+}
+
+/* end of what we do section */
+
+/* start of sponsors section */
+
+.sponsors-section {
+    padding-block: 5rem;
+    background: radial-gradient(#cbfe1cb0 0%, transparent 66%);
+}
+
+.sponsors-section .layer-left {
+    left: 0;
+    width: 128px;
+    z-index: 10;
+    background: linear-gradient(to right, var(--color-gray-900), transparent);
+}
+
+.sponsors-section .layer-right {
+    right: 0;
+    width: 128px;
+    z-index: 10;
+    background: linear-gradient(to left, var(--color-gray-900), transparent);
+}
+
+.sponsors-section .logos .image {
+    width: 96px;
+    height: 96px;
+}
+
+.sponsors-section .logos .logos-top .logo-group,
+.sponsors-section .logos .logos-bottom .logo-group {
+    min-width: max-content;
+}
+
+.sponsors-section .logos .logos-top {
+    animation: scroll-left 20s linear infinite;
+}
+
+.sponsors-section .logos .logos-bottom {
+    animation: scroll-right 20s linear infinite;
+}
+
+/* end of sponsors section */
+
+
+/* start of our team section */
+
+.our-team-section .team-member {
+    cursor: pointer;
+}
+
+.our-team-section .team-member .team-member-container {
+    height: 320px;
+}
+
+.our-team-section .team-member .team-member-container:before {
+    content: "";
+    background: inherit;
+    -webkit-backdrop-filter: grayscale()brightness(.9);
+    backdrop-filter: grayscale() brightness(.9);
+    z-index: 1;
+    height: 100%;
+    transition: transform .8s cubic-bezier(.4, 0, .2, 1);
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    transform: translateY(0);
+}
+
+.our-team-section .team-member .team-member-container:hover::before {
+    transform: translateY(-320px);
+}
+
+.our-team-section .team-member .team-member-container .layer-bottom {
+    background: linear-gradient(to top, #000000, transparent 40%);
+    opacity: 0.6;
+}
+
+.our-team-section .team-member .member-info .left-text {
+    writing-mode: vertical-rl;
+    text-orientation: mixed;
+}
+
+.our-team-section .members {
+    row-gap: var(--space-8);
+}
+
+/* end of our team section */
+
+/* start of contact us section */
+
+.contact-us-section {
+    background: linear-gradient(to bottom, var(--color-gray-900), var(--color-dark));
+}
+
+.contact-us-section .form-container,
+.contact-us-section .card {
+    background-color: var(--color-gray-800);
+    border-radius: 1rem;
+}
+
+.contact-us-section .card {
+    margin-bottom: var(--space-8) !important;
+}
+
+.contact-us-section .form-container {
+    padding: var(--space-8);
+
+}
+
+.contact-us-section .cards .card:last-child {
+    background: linear-gradient(to right, var(--color-primary), var(--color-green-400));
+}
+
+.contact-us-section .cards .card:last-child .icons a {
+    width: 48px;
+    height: 48px;
+}
+
+.contact-us-section form label {
+    color: var(--color-gray-300);
+}
+
+.contact-us-section form textarea {
+    resize: none;
+}
+
+.contact-us-section form select,
+.contact-us-section form input,
+.contact-us-section form textarea {
+    padding-block: .75rem;
+    background-color: var(--color-gray-700);
+    border-color: var(--color-gray-600) !important;
+}
+
+.contact-us-section form select::placeholder,
+.contact-us-section form input::placeholder,
+.contact-us-section form textarea::placeholder {
+    color: #f1f1f197 !important;
+}
+
+.form-select:focus,
+.form-control:focus,
+.form-subscribe input:focus {
+    color: var(--color-light) !important;
+    background-color: var(--color-gray-700) !important;
+    box-shadow: 0px 0px 0px 2px var(--color-primary);
+}
+
+.contact-us-section form .form-subscribe input {
+    width: 20px;
+    height: 20px;
+    border: .0625rem solid var(--color-gray-600);
+    margin-right: .75rem;
+    cursor: pointer;
+}
+
+.contact-us-section form .form-subscribe label {
+    color: var(--color-gray-400);
+}
+
+.contact-us-section form button {
+    margin-bottom: var(--space-8);
+}
+
+.contact-us-section .form-info {
+    padding-top: var(--space-8);
+}
+
+.contact-us-section .cards .card .icons a {
+    transition: background-color var(--fast-transition) cubic-bezier(.4, 0, .2, 1);
+}
+
+.contact-us-section .cards .card .icons a:hover {
+    background-color: hsl(218, 27%, 6%, .8) !important;
+}
+
+/* start of contact us section */
+
+footer {
+    padding-block: 4rem;
+}
+
+footer .copy-right-container {
+    padding-top: var(--space-8);
+}
+
+footer ul li {
+    margin-bottom: .75rem;
+}
+
+footer a {
+    transition: color var(--fast-transition) cubic-bezier(.4, 0, .2, 1);
+}
+
+footer a:hover {
+    color: var(--color-primary) !important;
+}
+
+@keyframes scroll-left {
+    0% {
+        transform: translate(0);
+    }
+
+    100% {
+        transform: translate(-50%);
+    }
+}
+
+@keyframes scroll-right {
+    from {
+        transform: translate(-50%);
+    }
+
+    to {
+        transform: translate(0);
+    }
+}
+
+@font-face {
+    font-family: Chakra Petch;
+    src: url(../fonts/ChakraPetch-Regular.ttf);
+    font-weight: 400;
+}
+
+@font-face {
+    font-family: Chakra Petch;
+    src: url(../fonts/ChakraPetch-Bold.ttf);
+    font-weight: 700;
+}
+
+@font-face {
+    font-family: Days one;
+    src: url(../fonts/DaysOne-Regular.ttf);
+}
+
+@media (min-width: 576px) {
+    .home-section .hero-image {
+        height: 300px;
+    }
+
+    .home-section .hero-section-text h1,
+    .home-section .hero-section-text h1 span {
+        font-size: 3rem;
+    }
+
+    .our-games-section .carousel .view-all {
+        margin-left: var(--space-8) !important;
+    }
+
+    .contact-us-section .card {
+        padding: var(--space-8) !important;
+
+    }
+}
+
+@media (min-width:768px) {
+    .home-section .hero-image {
+        height: 384px;
+    }
+
+    .home-section .hero-section-text h1,
+    .home-section .hero-section-text h1 span {
+        font-size: 3.75rem;
+        line-height: 1.25;
+    }
+
+    .home-section .buttons button {
+        max-width: fit-content;
+    }
+}
+
+@media (min-width: 992px) {
+    .contact-us-section .contact-us-section-container>.col-lg-6 {
+        width: 48% !important;
+    }
+
+    .home-section .container {
+        max-width: 100% !important;
+    }
+}
+
+@media (min-width: 1200px) {
+    .home-section .container {
+        max-width: 78rem !important;
+    }
+}
+
+@media (max-width: 991.98px) {
+    .toggle-logo {
+        width: 100% !important;
+    }
+
+    .navbar-collapse.show {
+        border-top: .0625rem solid var(--color-gray-800);
+    }
+
+    .navbar-nav {
+        border-bottom: .0625rem solid var(--color-gray-800);
+    }
+
+    .navbar .right-header .message-icon,
+    .navbar .right-header .notification-icon {
+        margin-bottom: 1.7rem;
+    }
+
+    .navbar .right-header .notification-icon {
+        margin-top: 1.7rem;
+    }
+
+    .navbar .right-header button {
+        padding-block: .75rem !important;
+        width: 100% !important;
+    }
+}
+
+@media (max-width: 767.98px) {
+    :root {
+        font-size: 15px;
+    }
+
+    .what-we-do-section .card .icon {
+        min-width: 2.625rem;
+        height: 2.625rem;
+        font-size: 1.0938rem !important;
+    }
+
+    .what-we-do-section .cards .col-6 {
+        padding-left: .4375rem !important;
+        padding-right: .4375rem !important;
+        margin-top: .875rem !important;
+    }
+
+    .what-we-do-section .cards .card h3 {
+        font-size: 1rem;
+    }
+
+    .sponsors-section .logos .image {
+        width: 79px;
+        height: 79px;
+    }
+
+    .contact-us-section .card .icon {
+        min-width: 3.5rem;
+        min-height: 3.5rem;
+    }
+}
+
+@media (max-width: 575.98px) {
+    :root {
+        font-size: 13px;
+    }
+
+    .our-games-section .buttons .carousel-buttons button {
+        width: 44px !important;
+        height: 44px !important;
+    }
+
+    .our-games-section .buttons button {
+        width: 100%;
+    }
+
+    .sponsors-section .layer-left,
+    .sponsors-section .layer-right {
+        width: 111px;
+    }
+
+    footer .copy-right .links a {
+        font-size: .75rem;
+    }
+}
+
+@media (max-width: 290px) {
+    :root {
+        font-size: 7px;
+    }
+
+    .contact-us-section,
+    .our-team-section,
+    .what-we-do-section,
+    .our-games-section {
+        padding-block: 4rem;
+    }
+
+    .container .title .top-title::after {
+        right: -48px;
+    }
+
+    .container .title .top-title::before {
+        left: -48px
+    }
+
+    .container .title .top-title::before,
+    .container .title .top-title::after {
+        width: 45px;
+    }
+
+    .home-section .hero-image {
+        height: 98px;
+    }
+
+    .home-section .badge-hero-section {
+        padding: 7px;
+        left: -6px;
+    }
+
+    .sponsors-section .layer-right,
+    .sponsors-section .layer-left {
+        width: 28px;
+    }
+
+    .sponsors-section .logos .image {
+        width: 60px;
+        height: 60px;
+    }
+
+    .our-team-section .team-member .team-member-container {
+        height: 173px;
+    }
+
+    .our-team-section .members {
+        row-gap: 2.3rem;
+    }
+
+    .our-games-section .buttons .carousel-buttons button {
+        width: 35px !important;
+        height: 35px !important;
+    }
+
+    .our-games-section .carousel-item .images .item-container {
+        height: 114px;
+    }
+
+    .contact-us-section form button {
+        margin-bottom: 1.5rem;
+    }
+
+    .contact-us-section .form-info {
+        padding-top: 1.5rem;
+    }
+
+    .contact-us-section .cards .card:last-child .icons a {
+        width: 27px;
+        height: 27px;
+    }
+
+    .contact-us-section .form-container {
+        padding: .75rem;
+    }
+}
